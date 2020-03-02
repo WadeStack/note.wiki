@@ -1,1 +1,1 @@
-Welcome to the note wiki!
+Welcome to the [WadeStack](https://github.com/WadeStack)'blog!
