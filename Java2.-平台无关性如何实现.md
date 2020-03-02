@@ -1,0 +1,1 @@
+Java基于Java虚拟机(Java Virtual Machine),java文件经javac编译为class文件，然后装有jre的机器，就能直接运行。
