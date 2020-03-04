@@ -1,7 +1,7 @@
 参考资料:
 - [list.sort()](https://docs.python.org/3.7/tutorial/datastructures.html?highlight=sort)
 - [sorted()](https://docs.python.org/3.7/library/functions.html#sorted)
-- [sortinghowtodo](https://docs.python.org/3.7/howto/sorting.html#sortinghowto)
+- [sorting how to do](https://docs.python.org/3.7/howto/sorting.html#sortinghowto)
 
 
 
